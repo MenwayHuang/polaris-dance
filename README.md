@@ -13,104 +13,26 @@
 <p align="center">
   <a href="https://polarisdance.online/"><strong>在线体验 ↗</strong></a>
   · <a href="#完整演示">看演示</a>
-  · <a href="#课件示例">看课件</a>
+  · <a href="#从主题生成-ppt">看课件</a>
   · <a href="#微信交流群">微信群</a>
 </p>
 
 ## 从主题生成 PPT
 
-告诉 Polaris Dance 这节课讲什么、讲给谁听。确认大纲后，它会逐页生成课件。
+输入一句主题，或写下完整的教学要求。确认大纲后，Polaris Dance 会逐页生成课件。
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>一句主题</strong>
-      <p>给初一学生讲朱自清的《春》。</p>
-    </td>
-    <td width="50%" valign="top">
-      <strong>完整要求</strong>
-      <p>给高一学生讲正弦函数，用图像讲解五点作图法和函数性质。</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="preview/1-spring/ours-3.jpg"><img src="preview/1-spring/ours-3.jpg" width="420" alt="《春》第 3 页，按盼春、绘春、赞春梳理课文结构"></a><br>
-      <a href="result/1-春.pdf">《春》完整 PDF</a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="preview/2-sine/ours-3.jpg"><img src="preview/2-sine/ours-3.jpg" width="420" alt="正弦函数第 3 页，标出五个关键点并连成正弦曲线"></a><br>
-      <a href="result/2-数学.pdf">正弦函数完整 PDF</a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="result/5-岳阳楼记.pdf"><img src="assets/yueyang-showcase.webp" width="960" alt="范仲淹《岳阳楼记》水墨封面，第 8 页对比悲与喜，第 11 页讲解先天下之忧而忧，后天下之乐而乐"></a>
+</p>
+
+<p align="center">
+  <strong>范仲淹《岳阳楼记》</strong>　12 页 · <a href="result/5-岳阳楼记.pdf">查看 PDF</a>
+</p>
 
 <details>
-<summary>查看正弦函数的原始提示词</summary>
-
-> 给高一学生讲一节课：正弦函数 y=sin x 的图像与性质。要讲清楚五点作图法、周期性、奇偶性、单调区间和最值，配合图像来讲
-
-</details>
-
-## 一句话修改指定页
-
-《力学第一课》生成后，在对话框里指定页码和修改要求。
-
-> 把第 3 页的标题改成浅绿色，标题和正文都换一种现有的字体。
-
-| 修改前 | 修改后 |
-| :---: | :---: |
-| <a href="preview/edit-demo-before.jpg"><img src="preview/edit-demo-before.jpg" width="420" alt="第 3 页修改前，橙红色标题配粗体正文"></a> | <a href="preview/edit-demo-after.jpg"><img src="preview/edit-demo-after.jpg" width="420" alt="第 3 页修改后，标题变为浅绿色，正文换了字体"></a> |
-
-[完整演示](#完整演示)从 2:03 开始展示对话修改，2:33 开始调整这一页的标题颜色和字体。
-
-## 课件示例
-
-前四份课件每份 8 页，《岳阳楼记》12 页。点击图片可以放大，点击下方的 PDF 可以查看整套课件。
-
-<table>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="preview/3-force/ours-2.jpg"><img src="preview/3-force/ours-2.jpg" width="420" alt="力学第一课第 2 页，从推车、拉弹簧、踢足球等生活场景引出力"></a><br>
-      <strong>物理 · 力学第一课</strong><br>从推车、拉弹簧、踢足球这些生活场景引出力
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="preview/4-redis/ours-5.jpg"><img src="preview/4-redis/ours-5.jpg" width="420" alt="Redis 第 5 页，热点 Key 过期引发缓存击穿的流程"></a><br>
-      <strong>后端 · Redis 缓存故障</strong><br>热点 Key 过期后，为什么会出现缓存击穿？
-    </td>
-  </tr>
-</table>
-
-| 课件 | 完整课件 | 同题对比 |
-| --- | --- | --- |
-| 语文 · 朱自清《春》 | [查看 PDF](result/1-春.pdf) | [逐页对比](compare/README.md#朱自清春) |
-| 数学 · 正弦函数 | [查看 PDF](result/2-数学.pdf) | [逐页对比](compare/README.md#正弦函数) |
-| 物理 · 力学第一课 | [查看 PDF](result/3-物理.pdf) | [逐页对比](compare/README.md#力学第一课) |
-| 后端 · Redis 缓存故障 | [查看 PDF](result/4-redis.pdf) | [逐页对比](compare/README.md#redis-缓存故障) |
-| 语文 · 范仲淹《岳阳楼记》 | [查看 PDF](result/5-岳阳楼记.pdf) | — |
-
-[查看 Polaris Dance、豆包和 Claude Opus 5.5 的原始提示词、模型设置与对比说明 →](compare/README.md)
-
-### 语文 · 范仲淹《岳阳楼记》
-
-<table>
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="preview/5-yueyang/ours-1.jpg"><img src="preview/5-yueyang/ours-1.jpg" width="420" alt="《岳阳楼记》封面，水墨风格的岳阳楼与洞庭湖"></a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="preview/5-yueyang/ours-11.jpg"><img src="preview/5-yueyang/ours-11.jpg" width="420" alt="《岳阳楼记》第 11 页，先天下之忧而忧，后天下之乐而乐"></a>
-    </td>
-  </tr>
-</table>
-
-**提示词**
+<summary>展开原始提示词和全部 12 页课件</summary>
 
 > 做一份高中语文课的ppt课件，讲范仲淹《岳阳楼记》，要求至少涉及到写作背景、结构脉络、写景与抒情、思想境界。
-
-12 页 · 16:9 · [查看完整 PDF](result/5-岳阳楼记.pdf)
-
-<details>
-<summary>展开 12 页</summary>
 
 | | | |
 | :--: | :--: | :--: |
@@ -120,6 +42,62 @@
 | <a href="preview/5-yueyang/ours-10.jpg"><img src="preview/5-yueyang/ours-10.jpg" width="240" alt="《岳阳楼记》第 10 页"></a> | <a href="preview/5-yueyang/ours-11.jpg"><img src="preview/5-yueyang/ours-11.jpg" width="240" alt="《岳阳楼记》第 11 页"></a> | <a href="preview/5-yueyang/ours-12.jpg"><img src="preview/5-yueyang/ours-12.jpg" width="240" alt="《岳阳楼记》第 12 页"></a> |
 
 </details>
+
+## 课件示例
+
+<table>
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <a href="preview/2-sine/ours-4.jpg"><img src="preview/2-sine/ours-4.jpg" width="420" alt="正弦函数第 4 页，通过平移一个周期的曲线得到完整图像"></a><br>
+      <strong>正弦函数</strong><br>
+      <a href="result/2-数学.pdf">PDF</a> · <a href="compare/README.md#正弦函数">逐页对比</a>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <a href="preview/3-force/ours-2.jpg"><img src="preview/3-force/ours-2.jpg" width="420" alt="力学第一课第 2 页，从推车、拉弹簧、踢足球等生活场景引出力"></a><br>
+      <strong>力学第一课</strong><br>
+      <a href="result/3-物理.pdf">PDF</a> · <a href="compare/README.md#力学第一课">逐页对比</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <a href="preview/1-spring/ours-3.jpg"><img src="preview/1-spring/ours-3.jpg" width="420" alt="《春》第 3 页，按盼春、绘春、赞春梳理课文结构"></a><br>
+      <strong>朱自清《春》</strong><br>
+      <a href="result/1-春.pdf">PDF</a> · <a href="compare/README.md#朱自清春">逐页对比</a>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <a href="preview/4-redis/ours-8.jpg"><img src="preview/4-redis/ours-8.jpg" width="420" alt="Redis 第 8 页，对比缓存穿透、击穿和雪崩的触发条件、影响与应对方法"></a><br>
+      <strong>Redis 缓存故障</strong><br>
+      <a href="result/4-redis.pdf">PDF</a> · <a href="compare/README.md#redis-缓存故障">逐页对比</a>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary>查看提示词示例 · 一句主题和完整要求</summary>
+
+**一句主题**
+
+> 给初一学生讲朱自清的《春》
+
+**完整要求**
+
+> 给高一学生讲一节课：正弦函数 y=sin x 的图像与性质。要讲清楚五点作图法、周期性、奇偶性、单调区间和最值，配合图像来讲
+
+</details>
+
+[对比 Polaris Dance、豆包和 Claude Opus 5.5 生成的四套 8 页课件 →](compare/README.md)
+
+## 一句话修改指定页
+
+在对话框里说出页码和修改要求。以下截图来自《力学第一课》的早期演示录屏。
+
+> 把第 3 页的标题改成浅绿色，标题和正文都换一种现有的字体。
+
+| 修改前 | 修改后 |
+| :---: | :---: |
+| <a href="preview/edit-demo-before.jpg"><img src="preview/edit-demo-before.jpg" width="420" alt="第 3 页修改前，橙红色标题配粗体正文"></a> | <a href="preview/edit-demo-after.jpg"><img src="preview/edit-demo-after.jpg" width="420" alt="第 3 页修改后，标题变为浅绿色，正文换了字体"></a> |
+
+在[完整演示](#完整演示)中，2:03 开始对话修改，2:33 调整第 3 页的颜色和字体。
 
 ## 在线体验
 
