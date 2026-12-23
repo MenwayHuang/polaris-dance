@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 320 320" width="320" height="320" role="img" aria-labelledby="name">
+<title id="name">戴着星星圣诞帽跳舞的卡比</title>
+<defs>
+  <g id="eye">
+    <ellipse rx="10.5" ry="25" fill="#2a1c3c"/>
+    <path d="M-7 5Q0 15 7 5Q6 21 0 21T-7 5" fill="#5578ca"/>
+    <ellipse cy="-10" rx="5.4" ry="10" fill="#fffdf9"/>
+  </g>
+  <path id="glint" d="M0 -18Q2 -2 14 0Q2 2 0 18Q-2 2 -14 0Q-2 -2 0 -18Z"/>
+</defs>
+<g stroke="#341d3d" stroke-width="5.7" stroke-linejoin="round" stroke-linecap="round">
+  <path fill="#ed2543" d="M159 248C152 272 137 292 93 296C58 299 44 289 54 272C65 250 111 227 139 232Z"/>
+  <path fill="#bc1446" stroke="none" d="M54 281C76 293 116 280 133 266L145 269Q130 289 91 293Q58 296 54 281Z"/>
+  <path fill="#ffaebe" stroke="none" d="M69 267Q75 258 92 255Q83 266 69 267Z"/>
+  <path fill="#ffacc6" d="M214 148C220 114 264 93 278 113C292 135 260 169 236 176Z"/>
+  <path fill="#f37fa5" stroke="none" d="M238 163Q268 152 279 122C281 141 256 168 235 173Z"/>
+  <path fill="#ffadc8" d="M64 171C67 120 111 88 163 89C210 90 253 126 253 181C253 230 214 270 163 272C111 275 68 240 64 196"/>
+  <path fill="#f786ab" stroke="none" d="M68 184C77 227 118 255 164 254C204 253 236 228 249 193C244 239 207 269 161 269C107 269 67 235 68 184Z"/>
+  <path fill="#ffadc8" d="M83 213C64 239 21 237 18 215C15 195 43 171 73 170"/>
+  <path fill="#f784ad" stroke="none" d="M21 213Q35 238 81 210Q67 229 40 228Q21 226 21 213Z"/>
+  <path d="M37 197Q43 191 51 189" fill="none" stroke="#ffe2e8" stroke-width="6"/>
+  <path fill="#ef2646" d="M193 246C199 214 232 181 265 180C292 179 301 200 288 224C275 249 240 277 213 274C196 272 190 260 193 246Z"/>
+  <path fill="#bd1241" stroke="none" d="M197 259Q218 270 254 243Q284 220 291 201C292 225 245 274 213 271Q201 270 197 259Z"/>
+  <path d="M242 197Q253 190 264 191" stroke="#ff9aab" stroke-width="7" fill="none"/>
+  <g transform="rotate(-12 166 181)" stroke="none">
+    <use xlink:href="#eye" x="146" y="168"/><use xlink:href="#eye" x="187" y="168"/>
+    <ellipse cx="111" cy="191" rx="16" ry="7.8" fill="#fb5c85"/>
+    <ellipse cx="220" cy="191" rx="15" ry="7.8" fill="#fb5c85"/>
+    <path fill="#711d40" stroke="#351e3c" stroke-width="4" d="M148 201Q166 206 185 201C183 217 174 228 166 228C157 228 150 214 148 201Z"/>
+    <path fill="#ff707a" d="M154 213Q166 205 179 213C172 230 161 230 154 213Z"/>
+  </g>
+  <path fill="#ef2541" d="M42 104C44 49 96 13 146 25Q190 31 220 87L78 127Q73 104 82 79Q60 83 42 104Z"/>
+  <path fill="#c41240" stroke="none" d="M90 114L80 112Q76 81 103 61Q92 83 96 93Q159 67 209 76L217 91Z"/>
+  <path d="M82 80Q89 65 103 61" fill="none" stroke-width="4.5"/>
+  <path d="M100 37Q120 28 137 32" stroke="#ff9094" stroke-width="6" fill="none"/>
+  <path fill="#fffbef" d="M66 111Q72 96 91 96Q101 82 119 84Q132 73 151 77Q172 66 186 74Q205 66 218 82C238 86 241 109 226 118Q217 125 201 119Q192 126 173 123Q160 132 144 129Q135 138 117 137Q108 149 90 147Q80 159 65 151C49 145 48 120 66 111Z"/>
+  <path fill="#e9dce1" stroke="none" d="M56 136Q68 147 87 138Q101 142 115 130Q130 131 143 121Q160 123 172 115Q186 119 201 112Q217 120 232 106Q225 125 201 116Q190 124 173 120Q160 129 143 126Q132 135 116 134Q103 146 89 144Q68 161 56 136Z"/>
+  <path d="M39 86L49 102L69 105L55 120L58 139L40 130L22 140L25 120L11 106L31 103Z" fill="#ffcf42" stroke-width="4.8"/>
+  <path d="M33 111L39 100L43 109" stroke="#fff3b0" stroke-width="4" fill="none"/>
+</g>
+<g fill="#ffbd26">
+ <use xlink:href="#glint" transform="translate(263 62) scale(1.35)"/>
+ <use xlink:href="#glint" transform="translate(293 85) scale(.62)"/>
+ <use xlink:href="#glint" transform="translate(177 288) scale(.7)"/>
+</g>
+</svg>
