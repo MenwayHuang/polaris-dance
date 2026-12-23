@@ -65,13 +65,13 @@
 
 ## 课件示例
 
-每份课件都有 8 页。点击图片可以放大，点击下方的 PDF 可以查看整套课件。
+前四份课件每份 8 页，《岳阳楼记》12 页。点击图片可以放大，点击下方的 PDF 可以查看整套课件。
 
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="preview/3-force/ours-6.jpg"><img src="preview/3-force/ours-6.jpg" width="420" alt="力学第一课第 6 页，用推门的例子讲解力的三要素"></a><br>
-      <strong>物理 · 力学第一课</strong><br>用推门的例子讲解力的三要素
+      <a href="preview/3-force/ours-2.jpg"><img src="preview/3-force/ours-2.jpg" width="420" alt="力学第一课第 2 页，从推车、拉弹簧、踢足球等生活场景引出力"></a><br>
+      <strong>物理 · 力学第一课</strong><br>从推车、拉弹簧、踢足球这些生活场景引出力
     </td>
     <td width="50%" align="center" valign="top">
       <a href="preview/4-redis/ours-5.jpg"><img src="preview/4-redis/ours-5.jpg" width="420" alt="Redis 第 5 页，热点 Key 过期引发缓存击穿的流程"></a><br>
@@ -86,8 +86,40 @@
 | 数学 · 正弦函数 | [查看 PDF](result/2-数学.pdf) | [逐页对比](compare/README.md#正弦函数) |
 | 物理 · 力学第一课 | [查看 PDF](result/3-物理.pdf) | [逐页对比](compare/README.md#力学第一课) |
 | 后端 · Redis 缓存故障 | [查看 PDF](result/4-redis.pdf) | [逐页对比](compare/README.md#redis-缓存故障) |
+| 语文 · 范仲淹《岳阳楼记》 | [查看 PDF](result/5-岳阳楼记.pdf) | — |
 
 [查看 Polaris Dance、豆包和 Claude Opus 5.5 的原始提示词、模型设置与对比说明 →](compare/README.md)
+
+### 语文 · 范仲淹《岳阳楼记》
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="preview/5-yueyang/ours-1.jpg"><img src="preview/5-yueyang/ours-1.jpg" width="420" alt="《岳阳楼记》封面，水墨风格的岳阳楼与洞庭湖"></a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="preview/5-yueyang/ours-11.jpg"><img src="preview/5-yueyang/ours-11.jpg" width="420" alt="《岳阳楼记》第 11 页，先天下之忧而忧，后天下之乐而乐"></a>
+    </td>
+  </tr>
+</table>
+
+**提示词**
+
+> 做一份高中语文课的ppt课件，讲范仲淹《岳阳楼记》，要求至少涉及到写作背景、结构脉络、写景与抒情、思想境界。
+
+12 页 · 16:9 · [查看完整 PDF](result/5-岳阳楼记.pdf)
+
+<details>
+<summary>展开 12 页</summary>
+
+| | | |
+| :--: | :--: | :--: |
+| <a href="preview/5-yueyang/ours-1.jpg"><img src="preview/5-yueyang/ours-1.jpg" width="240" alt="《岳阳楼记》第 1 页"></a> | <a href="preview/5-yueyang/ours-2.jpg"><img src="preview/5-yueyang/ours-2.jpg" width="240" alt="《岳阳楼记》第 2 页"></a> | <a href="preview/5-yueyang/ours-3.jpg"><img src="preview/5-yueyang/ours-3.jpg" width="240" alt="《岳阳楼记》第 3 页"></a> |
+| <a href="preview/5-yueyang/ours-4.jpg"><img src="preview/5-yueyang/ours-4.jpg" width="240" alt="《岳阳楼记》第 4 页"></a> | <a href="preview/5-yueyang/ours-5.jpg"><img src="preview/5-yueyang/ours-5.jpg" width="240" alt="《岳阳楼记》第 5 页"></a> | <a href="preview/5-yueyang/ours-6.jpg"><img src="preview/5-yueyang/ours-6.jpg" width="240" alt="《岳阳楼记》第 6 页"></a> |
+| <a href="preview/5-yueyang/ours-7.jpg"><img src="preview/5-yueyang/ours-7.jpg" width="240" alt="《岳阳楼记》第 7 页"></a> | <a href="preview/5-yueyang/ours-8.jpg"><img src="preview/5-yueyang/ours-8.jpg" width="240" alt="《岳阳楼记》第 8 页"></a> | <a href="preview/5-yueyang/ours-9.jpg"><img src="preview/5-yueyang/ours-9.jpg" width="240" alt="《岳阳楼记》第 9 页"></a> |
+| <a href="preview/5-yueyang/ours-10.jpg"><img src="preview/5-yueyang/ours-10.jpg" width="240" alt="《岳阳楼记》第 10 页"></a> | <a href="preview/5-yueyang/ours-11.jpg"><img src="preview/5-yueyang/ours-11.jpg" width="240" alt="《岳阳楼记》第 11 页"></a> | <a href="preview/5-yueyang/ours-12.jpg"><img src="preview/5-yueyang/ours-12.jpg" width="240" alt="《岳阳楼记》第 12 页"></a> |
+
+</details>
 
 ## 在线体验
 
