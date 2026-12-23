@@ -38,7 +38,7 @@
       <a href="result/1-春.pdf">《春》完整 PDF</a>
     </td>
     <td width="50%" align="center" valign="top">
-      <a href="preview/2-sine/ours-2.jpg"><img src="preview/2-sine/ours-2.jpg" width="420" alt="正弦函数第 2 页，标出五个关键点并连成正弦曲线"></a><br>
+      <a href="preview/2-sine/ours-3.jpg"><img src="preview/2-sine/ours-3.jpg" width="420" alt="正弦函数第 3 页，标出五个关键点并连成正弦曲线"></a><br>
       <a href="result/2-数学.pdf">正弦函数完整 PDF</a>
     </td>
   </tr>
@@ -70,8 +70,8 @@
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
-      <a href="preview/3-force/ours-5.jpg"><img src="preview/3-force/ours-5.jpg" width="420" alt="力学第一课第 5 页，用三扇门讲解力的三要素"></a><br>
-      <strong>物理 · 力学第一课</strong><br>用三扇门讲解力的三要素
+      <a href="preview/3-force/ours-6.jpg"><img src="preview/3-force/ours-6.jpg" width="420" alt="力学第一课第 6 页，用推门的例子讲解力的三要素"></a><br>
+      <strong>物理 · 力学第一课</strong><br>用推门的例子讲解力的三要素
     </td>
     <td width="50%" align="center" valign="top">
       <a href="preview/4-redis/ours-5.jpg"><img src="preview/4-redis/ours-5.jpg" width="420" alt="Redis 第 5 页，热点 Key 过期引发缓存击穿的流程"></a><br>
