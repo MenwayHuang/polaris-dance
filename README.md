@@ -8,12 +8,6 @@
   </a>
 </p>
 
-<p align="center">
-  <a href="https://giphy.com/gifs/kirby-nintendo-dance-l0HlIDueXmcWNTPO0">
-    <img src="https://media.giphy.com/media/l0HlIDueXmcWNTPO0/200.gif" width="96" height="72" alt="星之卡比跳舞（动画作者 Kéké）">
-  </a>
-</p>
-
 <p align="center"><strong>一句话做课件，再一句话改课件。</strong></p>
 
 <p align="center">
@@ -131,6 +125,12 @@ https://github.com/user-attachments/assets/b6f2a6b3-5b67-4841-a0b2-c14a612d7c92
 
 <p align="center">
   <a href="assets/wechat-group-qr.png"><img src="assets/wechat-group-qr.png" width="200" alt="Polaris Dance 微信交流群二维码"></a>
+</p>
+
+<p align="center">
+  <a href="https://giphy.com/gifs/kirby-nintendo-dance-l0HlIDueXmcWNTPO0">
+    <img src="https://media.giphy.com/media/l0HlIDueXmcWNTPO0/200.gif" width="96" height="72" alt="星之卡比跳舞（动画作者 Kéké）">
+  </a>
 </p>
 
 ---
